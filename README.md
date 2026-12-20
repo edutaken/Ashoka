@@ -1,2 +1,2 @@
 # Ashoka
-E-commerce App
+Clothing Shop Inventory App
